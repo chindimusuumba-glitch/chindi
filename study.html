@@ -1,0 +1,254 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        height: 100vh;
+        padding: 0;
+        margin: 0;
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        background-color: #050505;
+        background-image:
+          linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.7)),
+          url("thumbnails/file_00000000ff2c8208906b2127aa63cc29.png");
+        color: white;
+        background-size: 70%;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        margin-bottom: 1000px;
+        background-position: center;
+      }
+      .header {
+        height: 55px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+
+        filter: drop-shadow(10px 10px 10px #000);
+      }
+      .thumb {
+        width: 70px;
+        height: 40px;
+      }
+      .menu-logo {
+        border: none;
+        width: 30px;
+        height: 27px;
+        border-radius: 20px;
+        background-color: rgb(94, 93, 93);
+        margin-right: 10px;
+      }
+      .left-side {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-left: 30px;
+        width: 290px;
+        gap: 10px;
+      }
+      .center {
+        flex: 1;
+        max-width: 500px;
+        display: flex;
+        opacity: 0.4;
+
+        align-items: center;
+      }
+      .right-side {
+        width: 200px;
+        display: flex;
+        align-items: center;
+      }
+      .mic-logo {
+        margin-top: 3px;
+      }
+      .search-logo {
+        margin-top: 3px;
+        width: 20px;
+        height: 20px;
+      }
+      .search-bar {
+        flex: 1;
+        height: 26px;
+        padding-left: 18px;
+        font-size: 16px;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 3px;
+        box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+      }
+      .search-bar::placeholder {
+        font-family: Arial;
+        font-size: 16px;
+      }
+      .search-button {
+        border: none;
+        margin-right: 3px;
+      }
+      .mic-button {
+        border: none;
+        width: 30px;
+        height: 27px;
+        border-radius: 20px;
+      }
+      .contact-button {
+        width: 90px;
+        height: 30px;
+        background-color: #00d2be;
+        border-radius: 5px;
+        transition: opacity 0.15s;
+        border: none;
+        margin-right: 20px;
+      }
+      .contact-button:hover {
+        opacity: 0.5;
+      }
+      .contact-button:active {
+        opacity: 1;
+      }
+      .notification {
+        border: none;
+        width: 30px;
+        height: 27px;
+        border-radius: 20px;
+
+        background-color: gray;
+      }
+      .profile-picture {
+        width: 35px;
+        height: 35px;
+        object-fit: cover;
+        border-radius: 27px;
+        margin-left: 10px;
+      }
+      .content {
+        width: 200px;
+      }
+
+      .Portifoil {
+        color: #10131a;
+      }
+      .Portifoil:active {
+        color: grey;
+      }
+      .content-searchlogo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: 260px;
+        border: 1px solid #333;
+        border-radius: 999px;
+        background: #141414;
+        padding: 8px 14px;
+        margin-left: 70px;
+      }
+      .thumbs {
+        width: 25px;
+      }
+      .content-searchlogo:focus {
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+      }
+      .heading {
+        width: 300px;
+        font-weight: 200;
+        margin-left: 70px;
+        font-size: 50px;
+      }
+      .profile-info {
+        display: flex;
+        background-color: #f5f7f6;
+        color: #000;
+        height: 60px;
+        align-items: center;
+        width: 480px;
+        padding: 16px 24px;
+        border-bottom-left-radius: 20px;
+        border-top: 4px solid #00d2be;
+        justify-self: end;
+      }
+      .profile-pic {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 34px;
+        margin-right: 5px;
+      }
+      .cards {
+        display: flex;
+      }
+      .cards1,
+      .cards2,
+      .cards3,
+      .cards4 {
+        background-color: #c04747;
+        display: flex;
+        flex-direction: column;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left-side">
+        <img class="thumb" src="thumbnails/1797358569854(1).png" />
+
+        <p class="Portifoil">Portifoil</p>
+        <p class="Portifoil">Contacts</p>
+        <p class="Portifoil">Cars</p>
+        <p class="Portifoil">About</p>
+      </div>
+      <button class="contact-button">Let's talk</button>
+      <div class="center">
+        <input class="search-bar" type="text" placeholder="search" />
+        <button class="search-button">
+          <img class="search-logo" src="thumbnails/search.svg" />
+        </button>
+
+        <button class="mic-button">
+          <img class="mic-logo" src="thumbnails/voice-search-icon.svg" />
+        </button>
+      </div>
+
+      <div class="right-side">
+        <img class="menu-logo" src="thumbnails/hamburger-menu.svg" />
+        <img class="notification" src="thumbnails/notifications.svg" />
+        <img
+          class="profile-picture"
+          src="thumbnails/IMG_20261103_112233_492.jpg" />
+      </div>
+    </div>
+    <div class="content-searchlogo">
+      <span><img class="thumbs" src="thumbnails/1797896493995.png" /></span>
+      <input placeholder="Driving Performance With Unity" />
+    </div>
+
+    <h1 class="heading">
+      Delving into the details on the new for 23' Mercedes
+    </h1>
+    <div class="profile-info">
+      <div>
+        <img
+          class="profile-pic"
+          src="thumbnails/lewis-hamilton-monaco-grand-prix-british-grand-prix-formula-one-mercedes-amg-petronas-f1-team-driver-1e99c0e09db314ada073ea530ff1ae86.png" />
+      </div>
+      <div>
+        <p></p>
+      </div>
+
+      <p>Read what Hamilton thinks of our new car ahead of the 2023 season</p>
+    </div>
+    <div class="cards">
+      <p class="cards1">3 Days</p>
+      <p class="cards2">3 Days</p>
+      <p class="cards3">3 Days</p>
+      <p class="cards4">3 Days</p>
+    </div>
+  </body>
+</html>
